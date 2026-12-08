@@ -8,7 +8,7 @@ Currently focused on building for the web, exploring AI/ML, and developing proje
 
 ### 🚀 What I'm up to
 
-- 🔭 Building **Karaoki** — [add a short description of what it does]
+- 🔭 Building **Karaoki** — [ran into legal issues 😭😭😭]
 - 🌱 Exploring **Python, AI/ML and creative development**
 - 💻 Building responsive websites and practical (web) applications
 - 🎨 Experimenting with motion design, media and digital creativity
